@@ -33,17 +33,33 @@ foreach ($fileName in @('GameHub.ps1', 'GameHub.Engine.ps1', 'GameHub.xaml')) {
 if (Test-Path -LiteralPath (Join-Path $root 'README.md')) {
     Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination $stage -Force
 }
-$dataFiles = @(
-    'favorites.json', 'recent.json', 'custom_assets.json', 'manual_games.json',
-    'presets.json', 'pools.json', 'playtime.json', 'hidden.json', 'saves.json',
-    'settings.json', 'launch_actions.json', 'emulators.json', 'renames.json'
-)
-foreach ($fileName in $dataFiles) {
-    $source = Join-Path $root "data\$fileName"
+$utf8NoBom = [Text.UTF8Encoding]::new($false)
+[IO.File]::WriteAllText((Join-Path $stage 'favorites.json'), '[]', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'recent.json'), '[]', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'hidden.json'), '[]', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'manual_games.json'), '{}', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'music_cache.json'), '{}', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'pools.json'), '{}', $utf8NoBom)
+[IO.File]::WriteAllText((Join-Path $stage 'renames.json'), '{}', $utf8NoBom)
+foreach ($sharedJson in @('custom_assets.json', 'presets.json')) {
+    $source = Join-Path $root "data\$sharedJson"
     if (Test-Path -LiteralPath $source) {
         Copy-Item -LiteralPath $source -Destination $stage -Force
     }
 }
+$defaultSettings = [ordered]@{
+    ConsoleHotkeyEnabled    = $true
+    KeepInTray              = $true
+    StartWithWindows        = $false
+    DirectScanSteam         = $true
+    DirectScanEpic          = $true
+    DirectScanDiskE         = $true
+    AutoHighPerformance     = $true
+    AutoGameBoost           = $true
+    CloseProcessesText      = ''
+    RelaunchClosedProcesses = $true
+}
+[IO.File]::WriteAllText((Join-Path $stage 'settings.json'), (ConvertTo-Json -InputObject $defaultSettings -Depth 4), $utf8NoBom)
 
 Copy-Item -LiteralPath (Join-Path $root 'assets') -Destination $stage -Recurse -Force
 if ($Lite) {
