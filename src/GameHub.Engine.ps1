@@ -1547,21 +1547,6 @@ function Get-GamesLibraryCore {
         }
     }
 
-    if ($gameEntries.Count -eq 0 -and $metaMap.Count -gt 0) {
-        foreach ($name in ($metaMap.Keys | Sort-Object)) {
-            $gameEntries += [PSCustomObject]@{
-                Name         = $name
-                ShortcutPath = ''
-                FolderPath   = ''
-                Platform     = 'Windows'
-                IconSource   = ''
-                IconIndex    = 0
-                Arguments    = ''
-                IsManual     = $false
-            }
-        }
-    }
-
     $games = New-Object 'System.Collections.Generic.List[GameItemVM]'
     $brushConv = [System.Windows.Media.BrushConverter]::new()
 
@@ -4463,7 +4448,7 @@ function Save-CustomGameHeroZoom {
     [IO.File]::WriteAllText($path, $json, [Text.UTF8Encoding]::new($false))
 }
 
-$script:HubVersion = '1.0.0'
+$script:HubVersion = '1.0.1'
 
 function Get-RecommendedEmulators {
     return @(

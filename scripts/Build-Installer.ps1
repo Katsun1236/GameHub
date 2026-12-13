@@ -117,7 +117,7 @@ Remove-Item -LiteralPath $payload -Force -ErrorAction SilentlyContinue
 Remove-Item -LiteralPath $setupSource -Force -ErrorAction SilentlyContinue
 
 $manifestObj = [ordered]@{
-    version     = '1.0.0'
+    version     = '1.0.1'
     date        = (Get-Date -Format 'dd/MM/yyyy')
     downloadUrl = 'https://github.com/Katsun1236/GameHub/releases/latest/download/GameHub-Setup.exe'
     notes       = @(
