@@ -4677,7 +4677,7 @@ function Check-HubUpdate {
         $ManifestUrl = [string]$cfg.UpdateManifestUrl
     }
     if ([string]::IsNullOrWhiteSpace($ManifestUrl)) {
-        return [PSCustomObject]@{ HasUpdate = $false; Checked = $false; CurrentVersion = $script:HubVersion; Message = 'Aucune URL de mise à jour configurée (voir ⚙ Console).' }
+        $ManifestUrl = 'https://github.com/Katsun1236/GameHub/releases/latest/download/manifest.json'
     }
     try {
         [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -4715,7 +4715,8 @@ function Invoke-HubSelfUpdate {
         New-Item -ItemType Directory -Path $tmpDir -Force | Out-Null
 
         $isZip = ($DownloadUrl -match '\.zip(\?|$)')
-        $dlFile = Join-Path $tmpDir $(if ($isZip) { 'update.zip' } else { 'GameHub.exe' })
+        $isSetup = ($DownloadUrl -match 'Setup\.exe(\?|$)')
+        $dlFile = Join-Path $tmpDir $(if ($isZip) { 'update.zip' } elseif ($isSetup) { 'GameHub-Setup.exe' } else { 'GameHub.exe' })
         [void](Invoke-FastDownload -Url $DownloadUrl -OutFile $dlFile -Connections 8 -TimeoutSec 120)
 
         $targetExe = Join-Path $AppRoot 'GameHub.exe'
@@ -4725,14 +4726,20 @@ function Invoke-HubSelfUpdate {
         }
         $targetDir = Split-Path -Parent $targetExe
 
+        if ($isSetup) {
+            Start-Process -FilePath $dlFile
+            return [PSCustomObject]@{ Success = $true; Message = 'Installateur de mise à jour lancé...' }
+        }
+
         $batPath = Join-Path $tmpDir 'apply_update.bat'
         if ($isZip) {
             $extDir = Join-Path $tmpDir 'extracted'
             [System.IO.Compression.ZipFile]::ExtractToDirectory($dlFile, $extDir)
+            $srcRoot = if (Test-Path -LiteralPath (Join-Path $extDir 'GameHub')) { Join-Path $extDir 'GameHub' } else { $extDir }
             $bat = @(
                 '@echo off',
                 'timeout /t 2 /nobreak >nul',
-                "robocopy `"$extDir`" `"$targetDir`" GameHub.exe GameHub.ps1 GameHub.xaml GameHub.Engine.ps1 /NFL /NDL /NJH /NJS >nul",
+                "robocopy `"$srcRoot`" `"$targetDir`" /E /XD data /NFL /NDL /NJH /NJS >nul",
                 "start `"`" `"$targetExe`"",
                 "rmdir /s /q `"$tmpDir`""
             ) -join "`r`n"
