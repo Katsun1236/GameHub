@@ -1,0 +1,8 @@
+# User data & API keys
+data/
+
+# Build artifacts & downloaded tools
+dist/
+*.zip
+GameHub.exe
+assets/tools/yt-dlp.exe

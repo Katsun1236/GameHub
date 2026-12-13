@@ -1,0 +1,362 @@
+{
+    "Age of Empires IV":  {
+                              "Name":  "Age of Empires IV",
+                              "SteamId":  1466860,
+                              "AccentHex":  "#8A3E0F",
+                              "TrackLabel":  "Age of Empires IV — Main Theme",
+                              "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Age_of_Empires_IV.jpg",
+                              "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Age_of_Empires_IV.jpg",
+                              "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Age_of_Empires_IV.png",
+                              "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Age_of_Empires_IV.m4a"
+                          },
+    "Castlevania Belmont\u0027s Curse":  {
+                                             "Name":  "Castlevania Belmont\u0027s Curse",
+                                             "SteamId":  4231820,
+                                             "AccentHex":  "#F66F83",
+                                             "TrackLabel":  "Vampire Killer — Castlevania",
+                                             "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Castlevania_Belmont_s_Curse.png",
+                                             "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Castlevania_Belmont_s_Curse.png",
+                                             "LogoPath":  "",
+                                             "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Castlevania_Belmont_s_Curse.m4a"
+                                         },
+    "Constance":  {
+                      "Name":  "Constance",
+                      "SteamId":  2313700,
+                      "AccentHex":  "#7A4354",
+                      "TrackLabel":  "Inner Canvas Prelude — Constance OST",
+                      "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Constance.jpg",
+                      "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Constance.jpg",
+                      "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Constance.png",
+                      "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Constance.mp3"
+                  },
+    "Core.Keeper-SteamRIP.com":  {
+                                     "Name":  "Core.Keeper-SteamRIP.com",
+                                     "SteamId":  0,
+                                     "AccentHex":  "#E6B374",
+                                     "TrackLabel":  "Core.Keeper-SteamRIP.com — Original Theme",
+                                     "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Core_Keeper-SteamRIP_com.png",
+                                     "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Core_Keeper-SteamRIP_com.png",
+                                     "LogoPath":  "",
+                                     "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Core_Keeper-SteamRIP_com.m4a"
+                                 },
+    "Cult of the Lamb":  {
+                             "Name":  "Cult of the Lamb",
+                             "SteamId":  1313140,
+                             "AccentHex":  "#F62A2F",
+                             "TrackLabel":  "Praise the Lamb — River Boy",
+                             "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Cult_of_the_Lamb.jpg",
+                             "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Cult_of_the_Lamb.jpg",
+                             "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Cult_of_the_Lamb.png",
+                             "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Cult_of_the_Lamb.mp3"
+                         },
+    "Dead Cells":  {
+                       "Name":  "Dead Cells",
+                       "SteamId":  588650,
+                       "AccentHex":  "#EE051A",
+                       "TrackLabel":  "The Prisoner\u0027s Awakening — Dead Cells",
+                       "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Dead_Cells.jpg",
+                       "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Dead_Cells.jpg",
+                       "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Dead_Cells.png",
+                       "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Dead_Cells.m4a"
+                   },
+    "DREDGE-SteamRIP.com":  {
+                                "Name":  "DREDGE-SteamRIP.com",
+                                "SteamId":  0,
+                                "AccentHex":  "#E6B374",
+                                "TrackLabel":  "DREDGE-SteamRIP.com — Original Theme",
+                                "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\DREDGE-SteamRIP_com.png",
+                                "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\DREDGE-SteamRIP_com.png",
+                                "LogoPath":  "",
+                                "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\DREDGE-SteamRIP_com.wav"
+                            },
+    "Expedition 33":  {
+                          "Name":  "Expedition 33",
+                          "SteamId":  1903340,
+                          "AccentHex":  "#DFD29D",
+                          "TrackLabel":  "Alicia — Clair Obscur: Expedition 33",
+                          "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Expedition_33.jpg",
+                          "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Expedition_33.jpg",
+                          "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Expedition_33.png",
+                          "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Expedition_33.m4a"
+                      },
+    "Firewatch":  {
+                      "Name":  "Firewatch",
+                      "SteamId":  383870,
+                      "AccentHex":  "#FFB41D",
+                      "TrackLabel":  "Prologue — Firewatch OST",
+                      "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Firewatch.jpg",
+                      "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Firewatch.jpg",
+                      "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Firewatch.png",
+                      "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Firewatch.m4a"
+                  },
+    "Fortnite":  {
+                     "Name":  "Fortnite",
+                     "SteamId":  0,
+                     "AccentHex":  "#EF70B3",
+                     "TrackLabel":  "Battle Royale — Fortnite Theme",
+                     "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Fortnite.png",
+                     "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Fortnite.png",
+                     "LogoPath":  "",
+                     "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Fortnite.m4a"
+                 },
+    "Funnel Runners":  {
+                           "Name":  "Funnel Runners",
+                           "SteamId":  3712080,
+                           "AccentHex":  "#37BAF4",
+                           "TrackLabel":  "Storm Escape — Funnel Runners",
+                           "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Funnel_Runners.png",
+                           "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Funnel_Runners.png",
+                           "LogoPath":  "",
+                           "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Funnel_Runners.m4a"
+                       },
+    "Genshin Impact":  {
+                           "Name":  "Genshin Impact",
+                           "SteamId":  0,
+                           "AccentHex":  "#5EA3F6",
+                           "TrackLabel":  "Genshin Impact Main Theme — HOYO-MiX",
+                           "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Genshin_Impact.png",
+                           "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Genshin_Impact.png",
+                           "LogoPath":  "",
+                           "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Genshin_Impact.m4a"
+                       },
+    "Hollow Knight Silksong":  {
+                                   "Name":  "Hollow Knight Silksong",
+                                   "SteamId":  1030300,
+                                   "AccentHex":  "#FF7B39",
+                                   "TrackLabel":  "Enter Pharloom — Christopher Larkin",
+                                   "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Hollow_Knight_Silksong.jpg",
+                                   "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Hollow_Knight_Silksong.jpg",
+                                   "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Hollow_Knight_Silksong.png",
+                                   "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Hollow_Knight_Silksong.mp3"
+                               },
+    "Hollow Knight":  {
+                          "Name":  "Hollow Knight",
+                          "SteamId":  367520,
+                          "AccentHex":  "#29424D",
+                          "TrackLabel":  "Enter Hallownest — Christopher Larkin",
+                          "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Hollow_Knight.jpg",
+                          "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Hollow_Knight.jpg",
+                          "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Hollow_Knight.png",
+                          "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Hollow_Knight.m4a"
+                      },
+    "Hytale":  {
+                   "Name":  "Hytale",
+                   "SteamId":  0,
+                   "AccentHex":  "#33D097",
+                   "TrackLabel":  "Orbis Overture — Hytale",
+                   "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Hytale.png",
+                   "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Hytale.png",
+                   "LogoPath":  "",
+                   "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Hytale.m4a"
+               },
+    "JoJos-Bizarre-Adventure-ABR-SteamRIP.com":  {
+                                                     "Name":  "JoJos-Bizarre-Adventure-ABR-SteamRIP.com",
+                                                     "SteamId":  0,
+                                                     "AccentHex":  "#E6B374",
+                                                     "TrackLabel":  "JoJos-Bizarre-Adventure-ABR-SteamRIP.com — Original Theme",
+                                                     "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\JoJos-Bizarre-Adventure-ABR-SteamRIP_com.png",
+                                                     "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\JoJos-Bizarre-Adventure-ABR-SteamRIP_com.png",
+                                                     "LogoPath":  "",
+                                                     "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\JoJos-Bizarre-Adventure-ABR-SteamRIP_com.m4a"
+                                                 },
+    "LEGO Batman - Legacy of the Dark Knight":  {
+                                                    "Name":  "LEGO Batman - Legacy of the Dark Knight",
+                                                    "SteamId":  2215200,
+                                                    "AccentHex":  "#956105",
+                                                    "TrackLabel":  "The Batman Theme — Gotham City",
+                                                    "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\LEGO_Batman_-_Legacy_of_the_Dark_Knight.jpg",
+                                                    "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\LEGO_Batman_-_Legacy_of_the_Dark_Knight.png",
+                                                    "LogoPath":  "",
+                                                    "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\LEGO_Batman_-_Legacy_of_the_Dark_Knight.m4a"
+                                                },
+    "Megabonk-SteamRIP.com":  {
+                                  "Name":  "Megabonk-SteamRIP.com",
+                                  "SteamId":  0,
+                                  "AccentHex":  "#E6B374",
+                                  "TrackLabel":  "Megabonk-SteamRIP.com — Original Theme",
+                                  "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Megabonk-SteamRIP_com.png",
+                                  "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Megabonk-SteamRIP_com.png",
+                                  "LogoPath":  "",
+                                  "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Megabonk-SteamRIP_com.m4a"
+                              },
+    "Mindustry":  {
+                      "Name":  "Mindustry",
+                      "SteamId":  1127400,
+                      "AccentHex":  "#7181CD",
+                      "TrackLabel":  "Sector Launch — Mindustry",
+                      "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Mindustry.jpg",
+                      "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Mindustry.jpg",
+                      "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Mindustry.png",
+                      "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Mindustry.m4a"
+                  },
+    "Minecraft Dungeons":  {
+                               "Name":  "Minecraft Dungeons",
+                               "SteamId":  1672970,
+                               "AccentHex":  "#FC7811",
+                               "TrackLabel":  "Dungeons Theme — Peter Hont",
+                               "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Minecraft_Dungeons.jpg",
+                               "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Minecraft_Dungeons.jpg",
+                               "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Minecraft_Dungeons.png",
+                               "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Minecraft_Dungeons.m4a"
+                           },
+    "Nine Sols":  {
+                      "Name":  "Nine Sols",
+                      "SteamId":  1809540,
+                      "AccentHex":  "#FBA93A",
+                      "TrackLabel":  "Nine Sols Main Theme — FFXX",
+                      "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Nine_Sols.jpg",
+                      "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Nine_Sols.jpg",
+                      "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Nine_Sols.png",
+                      "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Nine_Sols.mp3"
+                  },
+    "Project.Zomboid-SteamRIP.com":  {
+                                         "Name":  "Project.Zomboid-SteamRIP.com",
+                                         "SteamId":  0,
+                                         "AccentHex":  "#E6B374",
+                                         "TrackLabel":  "Project.Zomboid-SteamRIP.com — Original Theme",
+                                         "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Project_Zomboid-SteamRIP_com.png",
+                                         "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Project_Zomboid-SteamRIP_com.png",
+                                         "LogoPath":  "",
+                                         "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Project_Zomboid-SteamRIP_com.m4a"
+                                     },
+    "Ratchet \u0026 Clank - Rift Apart":  {
+                                              "Name":  "Ratchet \u0026 Clank - Rift Apart",
+                                              "SteamId":  1895880,
+                                              "AccentHex":  "#AE46F4",
+                                              "TrackLabel":  "Rift Apart — Mark Mothersbaugh",
+                                              "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Ratchet___Clank_-_Rift_Apart.jpg",
+                                              "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Ratchet___Clank_-_Rift_Apart.jpg",
+                                              "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Ratchet___Clank_-_Rift_Apart.png",
+                                              "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Ratchet___Clank_-_Rift_Apart.m4a"
+                                          },
+    "RimWorld":  {
+                     "Name":  "RimWorld",
+                     "SteamId":  294100,
+                     "AccentHex":  "#018779",
+                     "TrackLabel":  "Ceta — Alistair Lindsay (RimWorld)",
+                     "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\RimWorld.jpg",
+                     "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\RimWorld.jpg",
+                     "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\RimWorld.png",
+                     "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\RimWorld.m4a"
+                 },
+    "ROB RUN":  {
+                    "Name":  "ROB RUN",
+                    "SteamId":  4262460,
+                    "AccentHex":  "#37BAF4",
+                    "TrackLabel":  "Neon Sprint — ROB RUN",
+                    "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\ROB_RUN.png",
+                    "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\ROB_RUN.png",
+                    "LogoPath":  "",
+                    "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\ROB_RUN.m4a"
+                },
+    "Rogue.AI.Simulator-SteamRIP.com":  {
+                                            "Name":  "Rogue.AI.Simulator-SteamRIP.com",
+                                            "SteamId":  0,
+                                            "AccentHex":  "#E6B374",
+                                            "TrackLabel":  "Rogue.AI.Simulator-SteamRIP.com — Original Theme",
+                                            "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Rogue_AI_Simulator-SteamRIP_com.png",
+                                            "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Rogue_AI_Simulator-SteamRIP_com.png",
+                                            "LogoPath":  "",
+                                            "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Rogue_AI_Simulator-SteamRIP_com.m4a"
+                                        },
+    "Satisfactory-SteamRIP.com":  {
+                                      "Name":  "Satisfactory-SteamRIP.com",
+                                      "SteamId":  0,
+                                      "AccentHex":  "#E6B374",
+                                      "TrackLabel":  "Satisfactory-SteamRIP.com — Original Theme",
+                                      "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Satisfactory-SteamRIP_com.png",
+                                      "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Satisfactory-SteamRIP_com.png",
+                                      "LogoPath":  "",
+                                      "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Satisfactory-SteamRIP_com.m4a"
+                                  },
+    "Schedule I":  {
+                       "Name":  "Schedule I",
+                       "SteamId":  3164500,
+                       "AccentHex":  "#6E5431",
+                       "TrackLabel":  "Night Shift — Schedule I",
+                       "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Schedule_I.jpg",
+                       "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Schedule_I.jpg",
+                       "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Schedule_I.png",
+                       "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Schedule_I.m4a"
+                   },
+    "Slime Rancher 2":  {
+                            "Name":  "Slime Rancher 2",
+                            "SteamId":  1657630,
+                            "AccentHex":  "#1CB1FC",
+                            "TrackLabel":  "All The Days Ahead — Slime Rancher 2 OST",
+                            "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Slime_Rancher_2.jpg",
+                            "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Slime_Rancher_2.jpg",
+                            "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Slime_Rancher_2.png",
+                            "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Slime_Rancher_2.mp3"
+                        },
+    "SPORE-SteamRIP.com":  {
+                               "Name":  "SPORE-SteamRIP.com",
+                               "SteamId":  0,
+                               "AccentHex":  "#E6B374",
+                               "TrackLabel":  "SPORE-SteamRIP.com — Original Theme",
+                               "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\SPORE-SteamRIP_com.png",
+                               "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\SPORE-SteamRIP_com.png",
+                               "LogoPath":  "",
+                               "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\SPORE-SteamRIP_com.m4a"
+                           },
+    "Stardew Valley":  {
+                           "Name":  "Stardew Valley",
+                           "SteamId":  413150,
+                           "AccentHex":  "#006ACD",
+                           "TrackLabel":  "Stardew Valley Overture — ConcernedApe",
+                           "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Stardew_Valley.jpg",
+                           "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Stardew_Valley.jpg",
+                           "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Stardew_Valley.png",
+                           "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Stardew_Valley.m4a"
+                       },
+    "Subnautica":  {
+                       "Name":  "Subnautica",
+                       "SteamId":  264710,
+                       "AccentHex":  "#0D9EFF",
+                       "TrackLabel":  "Abandon Ship — Simon Chylinski",
+                       "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Subnautica.jpg",
+                       "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Subnautica.jpg",
+                       "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Subnautica.png",
+                       "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Subnautica.mp3"
+                   },
+    "theHunter-CotW-SteamRIP.com":  {
+                                        "Name":  "theHunter-CotW-SteamRIP.com",
+                                        "SteamId":  0,
+                                        "AccentHex":  "#E6B374",
+                                        "TrackLabel":  "theHunter-CotW-SteamRIP.com — Original Theme",
+                                        "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\theHunter-CotW-SteamRIP_com.png",
+                                        "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\theHunter-CotW-SteamRIP_com.png",
+                                        "LogoPath":  "",
+                                        "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\theHunter-CotW-SteamRIP_com.wav"
+                                    },
+    "VALORANT":  {
+                     "Name":  "VALORANT",
+                     "SteamId":  0,
+                     "AccentHex":  "#F76F83",
+                     "TrackLabel":  "Die For You — VALORANT Champions",
+                     "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\VALORANT.png",
+                     "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\VALORANT.png",
+                     "LogoPath":  "",
+                     "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\VALORANT.m4a"
+                 },
+    "Worms W.M.D":  {
+                        "Name":  "Worms W.M.D",
+                        "SteamId":  327030,
+                        "AccentHex":  "#FFA374",
+                        "TrackLabel":  "Worms W.M.D Battle Theme — Team17",
+                        "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\Worms_W_M_D.jpg",
+                        "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\Worms_W_M_D.jpg",
+                        "LogoPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\logo\\Worms_W_M_D.png",
+                        "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\Worms_W_M_D.m4a"
+                    },
+    "You Are Empty":  {
+                          "Name":  "You Are Empty",
+                          "SteamId":  0,
+                          "AccentHex":  "#F09B0C",
+                          "TrackLabel":  "Soviet Echoes — You Are Empty",
+                          "HeroPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\hero\\You_Are_Empty.png",
+                          "CardPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\card\\You_Are_Empty.png",
+                          "LogoPath":  "",
+                          "MusicPath":  "C:\\Users\\basti\\.gemini\\antigravity\\scratch\\ExtractToE\\assets\\music\\You_Are_Empty.mp3"
+                      }
+}
